@@ -71,6 +71,8 @@ Clawd Mochi sits on your desk and shows animated expressions on a small color di
 
 ## Software setup
 
+Want an interactive checklist for the 3.3V wiring, Arduino IDE `ESP32C3 Dev Module` settings, `0.15–0.20 mm` print parameters, or troubleshooting the `ClaWD-Mochi` Wi-Fi hotspot before flashing locally? [Open the Clawd Mochi build & wiring guide](https://socialistic.ai/en/skill/clawd-mochi-ca0174?utm_source=github&utm_medium=readme&utm_campaign=20261204-3d-modeling-social-skills&utm_content=hyperlink) (independent fan-project reference; MIT code / CC BY-NC-SA 4.0 models).
+
 ### Step 1 — Install Arduino IDE
 
 Download [Arduino IDE 2.x](https://www.arduino.cc/en/software) and install it.
